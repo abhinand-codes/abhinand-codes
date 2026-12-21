@@ -85,7 +85,7 @@ Laravel 12 + Vue 3 blog/content platform with separate admin and reader-facing A
 ## 📊 GitHub Activity
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=abhinand-codes&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117" height="165"/>
+<img src="assets/stats.svg" width="100%" alt="GitHub stats: repos, contributions, commits and top languages"/>
 </div>
 
 <br>
