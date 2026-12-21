@@ -95,7 +95,7 @@ Base62 short codes, click tracking and a controller → service → repository l
 
 ### [EcoCart Local](https://github.com/abhinand-codes/eco-local-extension)
 *Shipped outside the Laravel comfort zone.*
-TypeScript/Vue 3 browser extension that finds local shopping alternatives while you browse. Unit + e2e tested.
+TypeScript/Vue 3 browser extension that finds local shopping alternatives while you browse. Vitest-tested with CI.
 
 `TypeScript` `Vue 3` `Playwright` `WebExtension`
 
