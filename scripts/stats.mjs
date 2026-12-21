@@ -4,7 +4,7 @@ import { writeFileSync } from "node:fs";
 const login = "abhinand-codes";
 const query = `query($login:String!){user(login:$login){
   followers{totalCount}
-  repositories(ownerAffiliation:OWNER,isFork:false,first:100,privacy:PUBLIC){totalCount nodes{stargazerCount languages(first:5,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}
+  repositories(ownerAffiliations:OWNER,isFork:false,first:100,privacy:PUBLIC){totalCount nodes{stargazerCount languages(first:5,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}
   contributionsCollection{totalCommitContributions restrictedContributionsCount contributionCalendar{totalContributions}}
 }}`;
 const res = await fetch("https://api.github.com/graphql", {
