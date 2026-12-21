@@ -9,7 +9,8 @@ const MONO = "Fira Code, Consolas, Menlo, monospace";
 const makeParticles = (areaH, startY, travel = 190) => {
   const glyphs = ["</>", "{ }", "$", "::", "=>", "PHP", "SQL", "API", "[ ]", "&&", "<?php", "git"];
   return glyphs.map((g, i) => {
-    const x = 40 + ((i * 83) % 920);
+    let x = 40 + ((i * 83) % 920);
+    if (x > 270 && x < 730) x = x < 500 ? x - 240 : x + 240; // keep the centre clear for the text
     const y0 = startY - (i % 3) * 20;
     const dur = 7 + (i % 5) * 1.6;
     const begin = -(i * 0.9);
