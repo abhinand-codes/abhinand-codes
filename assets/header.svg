@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Abhinand P P - Laravel Backend Engineer, Enterprise SaaS and Compliance Systems">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Abhinand P P - Software Engineer">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#0F2027"/><stop offset="0.5" stop-color="#203A43"/><stop offset="1" stop-color="#2C5364"/>
@@ -68,8 +68,8 @@
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.1s" fill="freeze"/>
     <text x="500" y="108" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#shine)" filter="url(#glow)" letter-spacing="1">Abhinand P P</text>
-    <text x="500" y="146" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#bfeaf7">Laravel Backend Engineer</text>
-    <text x="500" y="172" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#8fc7d8" letter-spacing="2">ENTERPRISE SAAS  ·  AUDIT, RISK &amp; COMPLIANCE SYSTEMS</text>
+    <text x="500" y="146" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#bfeaf7">Software Engineer</text>
+    <text x="500" y="172" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#8fc7d8" letter-spacing="2">PHP  ·  LARAVEL  ·  VUE  ·  TYPESCRIPT</text>
   </g>
   <g transform="translate(500,206)">
     <rect x="-118" y="-15" width="236" height="30" rx="15" fill="#0b1a20" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.6"/>

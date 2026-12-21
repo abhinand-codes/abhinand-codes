@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Abhinand P P — Laravel Backend Engineer, Enterprise SaaS & Compliance Systems"/>
+<img src="assets/header.svg" width="100%" alt="Abhinand P P — Software Engineer"/>
 
 <a href="https://abhinand-portfolio-six.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/abhinand-pp/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>

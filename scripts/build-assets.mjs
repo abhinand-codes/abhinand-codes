@@ -6,28 +6,31 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, 
 const FONT = "Segoe UI, Helvetica, Arial, sans-serif";
 const MONO = "Fira Code, Consolas, Menlo, monospace";
 
-/* ---------------------------------------------------------------- header */
-function header() {
-  const W = 1000, H = 280;
+const makeParticles = (areaH, startY, travel = 190) => {
   const glyphs = ["</>", "{ }", "$", "::", "=>", "PHP", "SQL", "API", "[ ]", "&&", "<?php", "git"];
-  const particles = glyphs.map((g, i) => {
+  return glyphs.map((g, i) => {
     const x = 40 + ((i * 83) % 920);
-    const y0 = 250 - (i % 3) * 20;
+    const y0 = startY - (i % 3) * 20;
     const dur = 7 + (i % 5) * 1.6;
     const begin = -(i * 0.9);
     const size = 14 + (i % 3) * 3;
     return `<text x="${x}" y="${y0}" font-family="${MONO}" font-size="${size}" fill="#9fd8e8" opacity="0">${esc(g)}
-      <animate attributeName="y" values="${y0};${y0 - 190}" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="${y0};${y0 - travel}" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/>
     </text>`;
   }).join("\n");
+};
 
+/* ---------------------------------------------------------------- header */
+function header() {
+  const W = 1000, H = 280;
+  const particles = makeParticles(260, 250);
   const wave = (base, amp, dur, op, fill) => {
     const p = (a) => `M0,${base} C150,${base + a} 350,${base - a} 500,${base} C650,${base + a} 850,${base - a} 1000,${base} L1000,${H} L0,${H} Z`;
     return `<path fill="${fill}" fill-opacity="${op}"><animate attributeName="d" dur="${dur}s" repeatCount="indefinite" values="${p(amp)};${p(-amp)};${p(amp)}"/></path>`;
   };
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Abhinand P P - Laravel Backend Engineer, Enterprise SaaS and Compliance Systems">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Abhinand P P - Software Engineer">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#0F2027"/><stop offset="0.5" stop-color="#203A43"/><stop offset="1" stop-color="#2C5364"/>
@@ -50,8 +53,8 @@ function header() {
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.1s" fill="freeze"/>
     <text x="500" y="108" text-anchor="middle" font-family="${FONT}" font-size="58" font-weight="800" fill="url(#shine)" filter="url(#glow)" letter-spacing="1">Abhinand P P</text>
-    <text x="500" y="146" text-anchor="middle" font-family="${FONT}" font-size="20" fill="#bfeaf7">Laravel Backend Engineer</text>
-    <text x="500" y="172" text-anchor="middle" font-family="${FONT}" font-size="15" fill="#8fc7d8" letter-spacing="2">ENTERPRISE SAAS  ·  AUDIT, RISK &amp; COMPLIANCE SYSTEMS</text>
+    <text x="500" y="146" text-anchor="middle" font-family="${FONT}" font-size="20" fill="#bfeaf7">Software Engineer</text>
+    <text x="500" y="172" text-anchor="middle" font-family="${FONT}" font-size="15" fill="#8fc7d8" letter-spacing="2">PHP  ·  LARAVEL  ·  VUE  ·  TYPESCRIPT</text>
   </g>
   <g transform="translate(500,206)">
     <rect x="-118" y="-15" width="236" height="30" rx="15" fill="#0b1a20" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.6"/>
@@ -154,28 +157,25 @@ ${cards}
 /* ---------------------------------------------------------------- footer */
 function footer() {
   const W = 1000, H = 150;
-  const wave = (base, amp, dur, op, fill) => {
-    const p = (a) => `M0,${base} C150,${base + a} 350,${base - a} 500,${base} C650,${base + a} 850,${base - a} 1000,${base} L1000,${H} L0,${H} Z`;
-    return `<path fill="${fill}" fill-opacity="${op}"><animate attributeName="d" dur="${dur}s" repeatCount="indefinite" values="${p(amp)};${p(-amp)};${p(amp)}"/></path>`;
-  };
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Abhinand P P - thanks for visiting">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2027"/><stop offset="0.5" stop-color="#203A43"/><stop offset="1" stop-color="#2C5364"/></linearGradient>
-  <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="350" y1="0" x2="650" y2="0" spreadMethod="repeat">
+  <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="700" y2="0" spreadMethod="repeat">
     <stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#7fe0ff"/><stop offset="1" stop-color="#ffffff"/>
-    <animateTransform attributeName="gradientTransform" type="translate" from="-300 0" to="300 0" dur="4s" repeatCount="indefinite"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="-400 0" to="400 0" dur="5s" repeatCount="indefinite"/>
   </linearGradient>
-  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fe0ff" stop-opacity="0"/><stop offset="0.5" stop-color="#7fe0ff"/><stop offset="1" stop-color="#7fe0ff" stop-opacity="0"/></linearGradient>
+  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <clipPath id="round"><rect width="${W}" height="${H}" rx="18"/></clipPath>
 </defs>
 <g clip-path="url(#round)">
   <rect width="${W}" height="${H}" fill="url(#bg)"/>
-  ${wave(95, 16, 6, 0.5, "#2C5364")}
-  ${wave(110, 13, 4.5, 0.7, "#203A43")}
-  ${wave(125, 10, 3.5, 0.95, "#0F2027")}
-  <text x="500" y="62" text-anchor="middle" font-family="${FONT}" font-size="40" font-weight="800" fill="url(#shine)" filter="url(#glow)" letter-spacing="1">Abhinand P P
-    <animate attributeName="opacity" values="0.85;1;0.85" dur="4s" repeatCount="indefinite"/></text>
-  <text x="500" y="88" text-anchor="middle" font-family="${MONO}" font-size="14" fill="#9fd8e8">Thanks for stopping by. Let's build something solid.</text>
+  <circle cx="880" cy="40" r="110" fill="#7fe0ff" opacity="0.07"><animate attributeName="r" values="100;130;100" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="110" cy="130" r="100" fill="#9fd8e8" opacity="0.06"><animate attributeName="r" values="90;115;90" dur="9s" repeatCount="indefinite"/></circle>
+  ${makeParticles(H, 140, 130)}
+  <text x="500" y="76" text-anchor="middle" font-family="${FONT}" font-size="48" font-weight="800" fill="url(#shine)" filter="url(#glow)" letter-spacing="1">Abhinand P P</text>
+  <rect x="380" y="90" width="240" height="2" rx="1" fill="url(#sweep)" opacity="0.8"><animate attributeName="x" values="140;620;140" dur="6s" repeatCount="indefinite"/></rect>
+  <text x="500" y="122" text-anchor="middle" font-family="${MONO}" font-size="14" fill="#9fd8e8">Thanks for stopping by. Let's build something solid.</text>
 </g>
 </svg>`;
 }
