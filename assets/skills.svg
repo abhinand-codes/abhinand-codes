@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450" role="img" aria-label="Skill ratings. Overall 72 out of 100. PHP 90%, Laravel 92%, REST API design 88%, MySQL 80%, PostgreSQL 65%, Redis 60%, JavaScript 78%, Vue.js 76%, TypeScript 70%, Tailwind CSS 70%, React 62%, Next.js 55%, System design 78%, Git &amp; GitHub 85%, Testing (Pest / PHPUnit) 70%, Docker 62%, Stripe &amp; payments 62%, CI/CD 50%">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="910" viewBox="0 0 1000 910" role="img" aria-label="Skill ratings. Overall 70 out of 100. PHP 90%, Laravel 92%, REST API design 88%, Auth (Sanctum, policies) 82%, MySQL 80%, PostgreSQL 65%, Redis 60%, HTML &amp; CSS 85%, JavaScript 78%, Tailwind CSS 78%, Vue.js 76%, TypeScript 72%, React 68%, Next.js 62%, Blade 85%, Vite 75%, Pinia &amp; Vue Router 72%, Inertia.js 70%, Node.js 62%, Alpine.js 55%, Chart.js 55%, Git &amp; GitHub 85%, System design 78%, Testing (Pest / PHPUnit) 70%, Docker 62%, Stripe &amp; payments 62%, Playwright &amp; Vitest 60%, CI/CD 50%, Vercel 72%, SVG &amp; CSS animation 72%, Vite + TypeScript sites 72%, shadcn/ui 55%, Framer Motion 50%, Zod validation 55%, Rust 10%, AI agents &amp; LLM apps 58%, System design at scale 45%">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2027"/><stop offset="0.5" stop-color="#203A43"/><stop offset="1" stop-color="#2C5364"/></linearGradient></defs>
-<rect width="1000" height="450" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="910" rx="18" fill="url(#bg)"/>
 <text x="24" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Languages &amp; Skills</text>
 <text x="24" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8fc7d8">Backend-first full-stack engineer · self-rated, updated with the work</text>
 <g transform="translate(832,38)">
   <circle r="24" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="6"/>
   <circle r="24" fill="none" stroke="#34d399" stroke-width="6" stroke-linecap="round" transform="rotate(-90)" stroke-dasharray="150.8" stroke-dashoffset="150.8">
-    <animate attributeName="stroke-dashoffset" from="150.8" to="42.2" dur="1.6s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></circle>
-  <text y="6" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">72</text>
+    <animate attributeName="stroke-dashoffset" from="150.8" to="45.2" dur="1.6s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></circle>
+  <text y="6" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">70</text>
   <text x="38" y="-2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">OVERALL</text>
-  <text x="38" y="16" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#d1fae5">72 / 100</text>
+  <text x="38" y="16" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#d1fae5">70 / 100</text>
 </g>
 <g transform="translate(24,78)">
-      <rect width="304" height="348" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#9fd8e8" stroke-opacity="0.22"/>
+      <rect width="304" height="394" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#9fd8e8" stroke-opacity="0.22" />
       <text x="20" y="36" font-family="Fira Code, Consolas, Menlo, monospace" font-size="16" fill="#7fe0ff">{ }</text>
       <text x="62" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Backend</text>
       <line x1="20" y1="46" x2="284" y2="46" stroke="#9fd8e8" stroke-opacity="0.15"/>
@@ -47,166 +47,374 @@
           <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.54s" fill="freeze"/></circle>
       </g>
 <g transform="translate(20,196)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Auth (Sanctum, policies)</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">82% · <tspan fill="#F97316" font-weight="700">Advanced</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#F97316">
+          <animate attributeName="width" from="0" to="216.5" dur="1.1s" begin="0.66s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#F97316" opacity="0"><animate attributeName="cx" from="0" to="216.5" dur="1.1s" begin="0.66s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.66s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,242)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">MySQL</text>
         <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">80% · <tspan fill="#4479A1" font-weight="700">Advanced</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#4479A1">
-          <animate attributeName="width" from="0" to="211.2" dur="1.1s" begin="0.66s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="211.2" dur="1.1s" begin="0.78s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#4479A1" opacity="0"><animate attributeName="cx" from="0" to="211.2" dur="1.1s" begin="0.66s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.66s" fill="freeze"/></circle>
+        <circle cy="24" r="6" fill="#4479A1" opacity="0"><animate attributeName="cx" from="0" to="211.2" dur="1.1s" begin="0.78s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.78s" fill="freeze"/></circle>
       </g>
-<g transform="translate(20,242)">
+<g transform="translate(20,288)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">PostgreSQL</text>
         <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">65% · <tspan fill="#6C8EBF" font-weight="700">Proficient</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#6C8EBF">
-          <animate attributeName="width" from="0" to="171.6" dur="1.1s" begin="0.78s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="171.6" dur="1.1s" begin="0.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#6C8EBF" opacity="0"><animate attributeName="cx" from="0" to="171.6" dur="1.1s" begin="0.78s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.78s" fill="freeze"/></circle>
+        <circle cy="24" r="6" fill="#6C8EBF" opacity="0"><animate attributeName="cx" from="0" to="171.6" dur="1.1s" begin="0.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.90s" fill="freeze"/></circle>
       </g>
-<g transform="translate(20,288)">
+<g transform="translate(20,334)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Redis</text>
         <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">60% · <tspan fill="#DC382D" font-weight="700">Proficient</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#DC382D">
-          <animate attributeName="width" from="0" to="158.4" dur="1.1s" begin="0.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="158.4" dur="1.1s" begin="1.02s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#DC382D" opacity="0"><animate attributeName="cx" from="0" to="158.4" dur="1.1s" begin="0.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.90s" fill="freeze"/></circle>
+        <circle cy="24" r="6" fill="#DC382D" opacity="0"><animate attributeName="cx" from="0" to="158.4" dur="1.1s" begin="1.02s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.02s" fill="freeze"/></circle>
       </g>
     </g>
 <g transform="translate(348,78)">
-      <rect width="304" height="348" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#9fd8e8" stroke-opacity="0.22"/>
+      <rect width="304" height="394" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#9fd8e8" stroke-opacity="0.22" />
       <text x="20" y="36" font-family="Fira Code, Consolas, Menlo, monospace" font-size="16" fill="#7fe0ff">&lt;/&gt;</text>
       <text x="62" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Frontend</text>
       <line x1="20" y1="46" x2="284" y2="46" stroke="#9fd8e8" stroke-opacity="0.15"/>
       <g transform="translate(20,58)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">HTML &amp; CSS</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">85% · <tspan fill="#E44D26" font-weight="700">Expert</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#E44D26">
+          <animate attributeName="width" from="0" to="224.4" dur="1.1s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#E44D26" opacity="0"><animate attributeName="cx" from="0" to="224.4" dur="1.1s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.55s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,104)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">JavaScript</text>
         <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">78% · <tspan fill="#F7DF1E" font-weight="700">Advanced</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#F7DF1E">
-          <animate attributeName="width" from="0" to="205.9" dur="1.1s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="205.9" dur="1.1s" begin="0.67s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#F7DF1E" opacity="0"><animate attributeName="cx" from="0" to="205.9" dur="1.1s" begin="0.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.55s" fill="freeze"/></circle>
+        <circle cy="24" r="6" fill="#F7DF1E" opacity="0"><animate attributeName="cx" from="0" to="205.9" dur="1.1s" begin="0.67s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.67s" fill="freeze"/></circle>
       </g>
-<g transform="translate(20,104)">
+<g transform="translate(20,150)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Tailwind CSS</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">78% · <tspan fill="#38BDF8" font-weight="700">Advanced</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#38BDF8">
+          <animate attributeName="width" from="0" to="205.9" dur="1.1s" begin="0.79s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#38BDF8" opacity="0"><animate attributeName="cx" from="0" to="205.9" dur="1.1s" begin="0.79s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.79s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,196)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Vue.js</text>
         <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">76% · <tspan fill="#42B883" font-weight="700">Advanced</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#42B883">
-          <animate attributeName="width" from="0" to="200.6" dur="1.1s" begin="0.67s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="200.6" dur="1.1s" begin="0.91s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#42B883" opacity="0"><animate attributeName="cx" from="0" to="200.6" dur="1.1s" begin="0.67s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.67s" fill="freeze"/></circle>
-      </g>
-<g transform="translate(20,150)">
-        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">TypeScript</text>
-        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">70% · <tspan fill="#3178C6" font-weight="700">Advanced</tspan></text>
-        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
-        <rect y="20" width="0" height="8" rx="4" fill="#3178C6">
-          <animate attributeName="width" from="0" to="184.8" dur="1.1s" begin="0.79s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-        </rect>
-        <circle cy="24" r="6" fill="#3178C6" opacity="0"><animate attributeName="cx" from="0" to="184.8" dur="1.1s" begin="0.79s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.79s" fill="freeze"/></circle>
-      </g>
-<g transform="translate(20,196)">
-        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Tailwind CSS</text>
-        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">70% · <tspan fill="#38BDF8" font-weight="700">Advanced</tspan></text>
-        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
-        <rect y="20" width="0" height="8" rx="4" fill="#38BDF8">
-          <animate attributeName="width" from="0" to="184.8" dur="1.1s" begin="0.91s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-        </rect>
-        <circle cy="24" r="6" fill="#38BDF8" opacity="0"><animate attributeName="cx" from="0" to="184.8" dur="1.1s" begin="0.91s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        <circle cy="24" r="6" fill="#42B883" opacity="0"><animate attributeName="cx" from="0" to="200.6" dur="1.1s" begin="0.91s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
           <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.91s" fill="freeze"/></circle>
       </g>
 <g transform="translate(20,242)">
-        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">React</text>
-        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">62% · <tspan fill="#61DAFB" font-weight="700">Proficient</tspan></text>
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">TypeScript</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">72% · <tspan fill="#3178C6" font-weight="700">Advanced</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
-        <rect y="20" width="0" height="8" rx="4" fill="#61DAFB">
-          <animate attributeName="width" from="0" to="163.7" dur="1.1s" begin="1.03s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#3178C6">
+          <animate attributeName="width" from="0" to="190.1" dur="1.1s" begin="1.03s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#61DAFB" opacity="0"><animate attributeName="cx" from="0" to="163.7" dur="1.1s" begin="1.03s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        <circle cy="24" r="6" fill="#3178C6" opacity="0"><animate attributeName="cx" from="0" to="190.1" dur="1.1s" begin="1.03s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
           <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.03s" fill="freeze"/></circle>
       </g>
 <g transform="translate(20,288)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">React</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">68% · <tspan fill="#61DAFB" font-weight="700">Proficient</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#61DAFB">
+          <animate attributeName="width" from="0" to="179.5" dur="1.1s" begin="1.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#61DAFB" opacity="0"><animate attributeName="cx" from="0" to="179.5" dur="1.1s" begin="1.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.15s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,334)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Next.js</text>
-        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">55% · <tspan fill="#E5E7EB" font-weight="700">Growing</tspan></text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">62% · <tspan fill="#E5E7EB" font-weight="700">Proficient</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#E5E7EB">
-          <animate attributeName="width" from="0" to="145.2" dur="1.1s" begin="1.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="163.7" dur="1.1s" begin="1.27s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#E5E7EB" opacity="0"><animate attributeName="cx" from="0" to="145.2" dur="1.1s" begin="1.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.15s" fill="freeze"/></circle>
+        <circle cy="24" r="6" fill="#E5E7EB" opacity="0"><animate attributeName="cx" from="0" to="163.7" dur="1.1s" begin="1.27s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.27s" fill="freeze"/></circle>
       </g>
     </g>
 <g transform="translate(672,78)">
-      <rect width="304" height="348" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#9fd8e8" stroke-opacity="0.22"/>
+      <rect width="304" height="394" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#9fd8e8" stroke-opacity="0.22" />
+      <text x="20" y="36" font-family="Fira Code, Consolas, Menlo, monospace" font-size="16" fill="#7fe0ff">[ ]</text>
+      <text x="62" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Frameworks &amp; Libraries</text>
+      <line x1="20" y1="46" x2="284" y2="46" stroke="#9fd8e8" stroke-opacity="0.15"/>
+      <g transform="translate(20,58)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Blade</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">85% · <tspan fill="#F4645F" font-weight="700">Expert</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#F4645F">
+          <animate attributeName="width" from="0" to="224.4" dur="1.1s" begin="0.80s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#F4645F" opacity="0"><animate attributeName="cx" from="0" to="224.4" dur="1.1s" begin="0.80s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.80s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,104)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Vite</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">75% · <tspan fill="#BD34FE" font-weight="700">Advanced</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#BD34FE">
+          <animate attributeName="width" from="0" to="198.0" dur="1.1s" begin="0.92s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#BD34FE" opacity="0"><animate attributeName="cx" from="0" to="198.0" dur="1.1s" begin="0.92s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.92s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,150)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Pinia &amp; Vue Router</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">72% · <tspan fill="#FFD859" font-weight="700">Advanced</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#FFD859">
+          <animate attributeName="width" from="0" to="190.1" dur="1.1s" begin="1.04s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#FFD859" opacity="0"><animate attributeName="cx" from="0" to="190.1" dur="1.1s" begin="1.04s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.04s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,196)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Inertia.js</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">70% · <tspan fill="#9553E9" font-weight="700">Advanced</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#9553E9">
+          <animate attributeName="width" from="0" to="184.8" dur="1.1s" begin="1.16s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#9553E9" opacity="0"><animate attributeName="cx" from="0" to="184.8" dur="1.1s" begin="1.16s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.16s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,242)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Node.js</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">62% · <tspan fill="#68A063" font-weight="700">Proficient</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#68A063">
+          <animate attributeName="width" from="0" to="163.7" dur="1.1s" begin="1.28s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#68A063" opacity="0"><animate attributeName="cx" from="0" to="163.7" dur="1.1s" begin="1.28s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.28s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,288)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Alpine.js</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">55% · <tspan fill="#77C1D2" font-weight="700">Growing</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#77C1D2">
+          <animate attributeName="width" from="0" to="145.2" dur="1.1s" begin="1.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#77C1D2" opacity="0"><animate attributeName="cx" from="0" to="145.2" dur="1.1s" begin="1.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.40s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,334)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Chart.js</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">55% · <tspan fill="#FF6384" font-weight="700">Growing</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#FF6384">
+          <animate attributeName="width" from="0" to="145.2" dur="1.1s" begin="1.52s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#FF6384" opacity="0"><animate attributeName="cx" from="0" to="145.2" dur="1.1s" begin="1.52s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.52s" fill="freeze"/></circle>
+      </g>
+    </g>
+<g transform="translate(24,492)">
+      <rect width="304" height="394" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#9fd8e8" stroke-opacity="0.22" />
       <text x="20" y="36" font-family="Fira Code, Consolas, Menlo, monospace" font-size="16" fill="#7fe0ff">&gt;_</text>
       <text x="62" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Engineering</text>
       <line x1="20" y1="46" x2="284" y2="46" stroke="#9fd8e8" stroke-opacity="0.15"/>
       <g transform="translate(20,58)">
-        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">System design</text>
-        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">78% · <tspan fill="#A78BFA" font-weight="700">Advanced</tspan></text>
-        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
-        <rect y="20" width="0" height="8" rx="4" fill="#A78BFA">
-          <animate attributeName="width" from="0" to="205.9" dur="1.1s" begin="0.80s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-        </rect>
-        <circle cy="24" r="6" fill="#A78BFA" opacity="0"><animate attributeName="cx" from="0" to="205.9" dur="1.1s" begin="0.80s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.80s" fill="freeze"/></circle>
-      </g>
-<g transform="translate(20,104)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Git &amp; GitHub</text>
         <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">85% · <tspan fill="#F05032" font-weight="700">Expert</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#F05032">
-          <animate attributeName="width" from="0" to="224.4" dur="1.1s" begin="0.92s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="224.4" dur="1.1s" begin="1.05s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#F05032" opacity="0"><animate attributeName="cx" from="0" to="224.4" dur="1.1s" begin="0.92s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="0.92s" fill="freeze"/></circle>
+        <circle cy="24" r="6" fill="#F05032" opacity="0"><animate attributeName="cx" from="0" to="224.4" dur="1.1s" begin="1.05s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.05s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,104)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">System design</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">78% · <tspan fill="#A78BFA" font-weight="700">Advanced</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#A78BFA">
+          <animate attributeName="width" from="0" to="205.9" dur="1.1s" begin="1.17s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#A78BFA" opacity="0"><animate attributeName="cx" from="0" to="205.9" dur="1.1s" begin="1.17s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.17s" fill="freeze"/></circle>
       </g>
 <g transform="translate(20,150)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Testing (Pest / PHPUnit)</text>
         <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">70% · <tspan fill="#4FC08D" font-weight="700">Advanced</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#4FC08D">
-          <animate attributeName="width" from="0" to="184.8" dur="1.1s" begin="1.04s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="184.8" dur="1.1s" begin="1.29s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#4FC08D" opacity="0"><animate attributeName="cx" from="0" to="184.8" dur="1.1s" begin="1.04s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.04s" fill="freeze"/></circle>
+        <circle cy="24" r="6" fill="#4FC08D" opacity="0"><animate attributeName="cx" from="0" to="184.8" dur="1.1s" begin="1.29s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.29s" fill="freeze"/></circle>
       </g>
 <g transform="translate(20,196)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Docker</text>
         <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">62% · <tspan fill="#2496ED" font-weight="700">Proficient</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#2496ED">
-          <animate attributeName="width" from="0" to="163.7" dur="1.1s" begin="1.16s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="163.7" dur="1.1s" begin="1.41s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#2496ED" opacity="0"><animate attributeName="cx" from="0" to="163.7" dur="1.1s" begin="1.16s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.16s" fill="freeze"/></circle>
+        <circle cy="24" r="6" fill="#2496ED" opacity="0"><animate attributeName="cx" from="0" to="163.7" dur="1.1s" begin="1.41s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.41s" fill="freeze"/></circle>
       </g>
 <g transform="translate(20,242)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Stripe &amp; payments</text>
         <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">62% · <tspan fill="#635BFF" font-weight="700">Proficient</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#635BFF">
-          <animate attributeName="width" from="0" to="163.7" dur="1.1s" begin="1.28s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="163.7" dur="1.1s" begin="1.53s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#635BFF" opacity="0"><animate attributeName="cx" from="0" to="163.7" dur="1.1s" begin="1.28s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.28s" fill="freeze"/></circle>
+        <circle cy="24" r="6" fill="#635BFF" opacity="0"><animate attributeName="cx" from="0" to="163.7" dur="1.1s" begin="1.53s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.53s" fill="freeze"/></circle>
       </g>
 <g transform="translate(20,288)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Playwright &amp; Vitest</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">60% · <tspan fill="#45BA4B" font-weight="700">Proficient</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#45BA4B">
+          <animate attributeName="width" from="0" to="158.4" dur="1.1s" begin="1.65s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#45BA4B" opacity="0"><animate attributeName="cx" from="0" to="158.4" dur="1.1s" begin="1.65s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.65s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,334)">
         <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">CI/CD</text>
         <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">50% · <tspan fill="#F59E0B" font-weight="700">Growing</tspan></text>
         <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
         <rect y="20" width="0" height="8" rx="4" fill="#F59E0B">
-          <animate attributeName="width" from="0" to="132.0" dur="1.1s" begin="1.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="width" from="0" to="132.0" dur="1.1s" begin="1.77s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
         </rect>
-        <circle cy="24" r="6" fill="#F59E0B" opacity="0"><animate attributeName="cx" from="0" to="132.0" dur="1.1s" begin="1.40s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
-          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.40s" fill="freeze"/></circle>
+        <circle cy="24" r="6" fill="#F59E0B" opacity="0"><animate attributeName="cx" from="0" to="132.0" dur="1.1s" begin="1.77s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.77s" fill="freeze"/></circle>
+      </g>
+    </g>
+<g transform="translate(348,492)">
+      <rect width="304" height="394" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#9fd8e8" stroke-opacity="0.22" />
+      <text x="20" y="36" font-family="Fira Code, Consolas, Menlo, monospace" font-size="16" fill="#7fe0ff">~/</text>
+      <text x="62" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Portfolio &amp; Deploy</text>
+      <line x1="20" y1="46" x2="284" y2="46" stroke="#9fd8e8" stroke-opacity="0.15"/>
+      <g transform="translate(20,58)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Vercel</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">72% · <tspan fill="#E5E7EB" font-weight="700">Advanced</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#E5E7EB">
+          <animate attributeName="width" from="0" to="190.1" dur="1.1s" begin="1.30s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#E5E7EB" opacity="0"><animate attributeName="cx" from="0" to="190.1" dur="1.1s" begin="1.30s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.30s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,104)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">SVG &amp; CSS animation</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">72% · <tspan fill="#7FE0FF" font-weight="700">Advanced</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#7FE0FF">
+          <animate attributeName="width" from="0" to="190.1" dur="1.1s" begin="1.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#7FE0FF" opacity="0"><animate attributeName="cx" from="0" to="190.1" dur="1.1s" begin="1.42s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.42s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,150)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Vite + TypeScript sites</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">72% · <tspan fill="#646CFF" font-weight="700">Advanced</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#646CFF">
+          <animate attributeName="width" from="0" to="190.1" dur="1.1s" begin="1.54s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#646CFF" opacity="0"><animate attributeName="cx" from="0" to="190.1" dur="1.1s" begin="1.54s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.54s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,196)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">shadcn/ui</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">55% · <tspan fill="#A1A1AA" font-weight="700">Growing</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#A1A1AA">
+          <animate attributeName="width" from="0" to="145.2" dur="1.1s" begin="1.66s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#A1A1AA" opacity="0"><animate attributeName="cx" from="0" to="145.2" dur="1.1s" begin="1.66s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.66s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,242)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Framer Motion</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">50% · <tspan fill="#EC4899" font-weight="700">Growing</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#EC4899">
+          <animate attributeName="width" from="0" to="132.0" dur="1.1s" begin="1.78s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#EC4899" opacity="0"><animate attributeName="cx" from="0" to="132.0" dur="1.1s" begin="1.78s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.78s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,288)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Zod validation</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">55% · <tspan fill="#3E67B1" font-weight="700">Growing</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#3E67B1">
+          <animate attributeName="width" from="0" to="145.2" dur="1.1s" begin="1.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#3E67B1" opacity="0"><animate attributeName="cx" from="0" to="145.2" dur="1.1s" begin="1.90s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.90s" fill="freeze"/></circle>
+      </g>
+    </g>
+<g transform="translate(672,492)">
+      <rect width="304" height="394" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#F59E0B" stroke-opacity="0.5" stroke-dasharray="6 5"/>
+      <text x="20" y="36" font-family="Fira Code, Consolas, Menlo, monospace" font-size="16" fill="#7fe0ff">+1</text>
+      <text x="62" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Learning Next</text>
+      <line x1="20" y1="46" x2="284" y2="46" stroke="#9fd8e8" stroke-opacity="0.15"/>
+      <g transform="translate(20,58)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">Rust</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">10% · <tspan fill="#F74C00" font-weight="700">Just starting</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#F74C00">
+          <animate attributeName="width" from="0" to="26.4" dur="1.1s" begin="1.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#F74C00" opacity="0"><animate attributeName="cx" from="0" to="26.4" dur="1.1s" begin="1.55s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.55s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,104)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">AI agents &amp; LLM apps</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">58% · <tspan fill="#34D399" font-weight="700">Growing</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#34D399">
+          <animate attributeName="width" from="0" to="153.1" dur="1.1s" begin="1.67s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#34D399" opacity="0"><animate attributeName="cx" from="0" to="153.1" dur="1.1s" begin="1.67s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.67s" fill="freeze"/></circle>
+      </g>
+<g transform="translate(20,150)">
+        <text y="12" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6f4f9">System design at scale</text>
+        <text x="264" y="12" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8fc7d8">45% · <tspan fill="#A78BFA" font-weight="700">Growing</tspan></text>
+        <rect y="20" width="264" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+        <rect y="20" width="0" height="8" rx="4" fill="#A78BFA">
+          <animate attributeName="width" from="0" to="118.8" dur="1.1s" begin="1.79s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+        </rect>
+        <circle cy="24" r="6" fill="#A78BFA" opacity="0"><animate attributeName="cx" from="0" to="118.8" dur="1.1s" begin="1.79s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/>
+          <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="1.79s" fill="freeze"/></circle>
       </g>
     </g>
 </svg>

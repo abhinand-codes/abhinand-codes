@@ -32,7 +32,7 @@ small and correct than something large and fragile.
 ## 🧠 Languages & Skills
 
 <div align="center">
-<img src="assets/skills.svg" width="100%" alt="Skill ratings: PHP 90, Laravel 92, REST API design 88, MySQL 80, JavaScript 78, Vue.js 76, TypeScript 70, Git 85, and more. Overall 72 out of 100."/>
+<img src="assets/skills.svg" width="100%" alt="Skill ratings across backend, frontend, frameworks, engineering and deployment. PHP 90, Laravel 92, Blade 85, HTML and CSS 85, JavaScript 78, Vue 76, Node.js 62. Overall 70 out of 100. Currently learning Rust.""/>
 </div>
 
 <br>

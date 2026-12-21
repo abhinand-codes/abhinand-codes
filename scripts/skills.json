@@ -9,6 +9,7 @@
         { "name": "PHP", "level": 90, "color": "#8892BF" },
         { "name": "Laravel", "level": 92, "color": "#FF2D20" },
         { "name": "REST API design", "level": 88, "color": "#2CA5E0" },
+        { "name": "Auth (Sanctum, policies)", "level": 82, "color": "#F97316" },
         { "name": "MySQL", "level": 80, "color": "#4479A1" },
         { "name": "PostgreSQL", "level": 65, "color": "#6C8EBF" },
         { "name": "Redis", "level": 60, "color": "#DC382D" }
@@ -18,24 +19,61 @@
       "title": "Frontend",
       "icon": "</>",
       "skills": [
+        { "name": "HTML & CSS", "level": 85, "color": "#E44D26" },
         { "name": "JavaScript", "level": 78, "color": "#F7DF1E" },
+        { "name": "Tailwind CSS", "level": 78, "color": "#38BDF8" },
         { "name": "Vue.js", "level": 76, "color": "#42B883" },
-        { "name": "TypeScript", "level": 70, "color": "#3178C6" },
-        { "name": "Tailwind CSS", "level": 70, "color": "#38BDF8" },
-        { "name": "React", "level": 62, "color": "#61DAFB" },
-        { "name": "Next.js", "level": 55, "color": "#E5E7EB" }
+        { "name": "TypeScript", "level": 72, "color": "#3178C6" },
+        { "name": "React", "level": 68, "color": "#61DAFB" },
+        { "name": "Next.js", "level": 62, "color": "#E5E7EB" }
+      ]
+    },
+    {
+      "title": "Frameworks & Libraries",
+      "icon": "[ ]",
+      "skills": [
+        { "name": "Blade", "level": 85, "color": "#F4645F" },
+        { "name": "Vite", "level": 75, "color": "#BD34FE" },
+        { "name": "Pinia & Vue Router", "level": 72, "color": "#FFD859" },
+        { "name": "Inertia.js", "level": 70, "color": "#9553E9" },
+        { "name": "Node.js", "level": 62, "color": "#68A063" },
+        { "name": "Alpine.js", "level": 55, "color": "#77C1D2" },
+        { "name": "Chart.js", "level": 55, "color": "#FF6384" }
       ]
     },
     {
       "title": "Engineering",
       "icon": ">_",
       "skills": [
-        { "name": "System design", "level": 78, "color": "#A78BFA" },
         { "name": "Git & GitHub", "level": 85, "color": "#F05032" },
+        { "name": "System design", "level": 78, "color": "#A78BFA" },
         { "name": "Testing (Pest / PHPUnit)", "level": 70, "color": "#4FC08D" },
         { "name": "Docker", "level": 62, "color": "#2496ED" },
         { "name": "Stripe & payments", "level": 62, "color": "#635BFF" },
+        { "name": "Playwright & Vitest", "level": 60, "color": "#45BA4B" },
         { "name": "CI/CD", "level": 50, "color": "#F59E0B" }
+      ]
+    },
+    {
+      "title": "Portfolio & Deploy",
+      "icon": "~/",
+      "skills": [
+        { "name": "Vercel", "level": 72, "color": "#E5E7EB" },
+        { "name": "SVG & CSS animation", "level": 72, "color": "#7FE0FF" },
+        { "name": "Vite + TypeScript sites", "level": 72, "color": "#646CFF" },
+        { "name": "shadcn/ui", "level": 55, "color": "#A1A1AA" },
+        { "name": "Framer Motion", "level": 50, "color": "#EC4899" },
+        { "name": "Zod validation", "level": 55, "color": "#3E67B1" }
+      ]
+    },
+    {
+      "title": "Learning Next",
+      "icon": "+1",
+      "learning": true,
+      "skills": [
+        { "name": "Rust", "level": 10, "color": "#F74C00" },
+        { "name": "AI agents & LLM apps", "level": 58, "color": "#34D399" },
+        { "name": "System design at scale", "level": 45, "color": "#A78BFA" }
       ]
     }
   ]

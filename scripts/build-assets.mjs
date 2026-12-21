@@ -93,18 +93,23 @@ ${groups}
 }
 
 /* ---------------------------------------------------------------- skills */
-const label = (v) => (v >= 85 ? "Expert" : v >= 70 ? "Advanced" : v >= 60 ? "Proficient" : "Growing");
+const label = (v) => (v >= 85 ? "Expert" : v >= 70 ? "Advanced" : v >= 60 ? "Proficient" : v >= 30 ? "Growing" : "Just starting");
 function skills() {
   const cfg = JSON.parse(readFileSync("scripts/skills.json", "utf8"));
   const all = cfg.categories.flatMap((c) => c.skills);
-  const overall = Math.round(all.reduce((a, s) => a + s.level, 0) / all.length);
+  const rated = cfg.categories.filter((c) => !c.learning).flatMap((c) => c.skills);
+  const overall = Math.round(rated.reduce((a, s) => a + s.level, 0) / rated.length);
   const W = 1000, CARD_W = 304, GAP = 20, X0 = 24, ROW = 46, HEAD = 58;
-  const rows = Math.max(...cfg.categories.map((c) => c.skills.length));
-  const CARD_H = HEAD + rows * ROW + 14, TOP = 78, H = TOP + CARD_H + 24;
+  const COLS = 3, TOP = 78, ROW_GAP = 20;
+  const bandRows = [];
+  cfg.categories.forEach((c, i) => { const b = Math.floor(i / COLS); bandRows[b] = Math.max(bandRows[b] || 0, c.skills.length); });
+  const bandH = bandRows.map((r) => HEAD + r * ROW + 14);
+  const bandY = bandH.map((_, b) => TOP + bandH.slice(0, b).reduce((a, h) => a + h + ROW_GAP, 0));
+  const H = bandY[bandY.length - 1] + bandH[bandH.length - 1] + 24;
   const BAR_W = CARD_W - 40, R = 24, CIRC = 2 * Math.PI * R;
 
   const cards = cfg.categories.map((cat, ci) => {
-    const x = X0 + ci * (CARD_W + GAP);
+    const band = Math.floor(ci / COLS), x = X0 + (ci % COLS) * (CARD_W + GAP), CARD_H = bandH[band];
     const rowsSvg = cat.skills.map((s, si) => {
       const y = HEAD + si * ROW, begin = (0.3 + ci * 0.25 + si * 0.12).toFixed(2);
       const fillW = (BAR_W * s.level) / 100;
@@ -119,8 +124,8 @@ function skills() {
           <animate attributeName="opacity" values="0;0.9;0" dur="1.6s" begin="${begin}s" fill="freeze"/></circle>
       </g>`;
     }).join("\n");
-    return `<g transform="translate(${x},${TOP})">
-      <rect width="${CARD_W}" height="${CARD_H}" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#9fd8e8" stroke-opacity="0.22"/>
+    return `<g transform="translate(${x},${bandY[band]})">
+      <rect width="${CARD_W}" height="${CARD_H}" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="${cat.learning ? "#F59E0B" : "#9fd8e8"}" stroke-opacity="${cat.learning ? 0.5 : 0.22}" ${cat.learning ? 'stroke-dasharray="6 5"' : ""}/>
       <text x="20" y="36" font-family="${MONO}" font-size="16" fill="#7fe0ff">${esc(cat.icon)}</text>
       <text x="62" y="36" font-family="${FONT}" font-size="18" font-weight="700" fill="#ffffff">${esc(cat.title)}</text>
       <line x1="20" y1="46" x2="${CARD_W - 20}" y2="46" stroke="#9fd8e8" stroke-opacity="0.15"/>
@@ -146,6 +151,36 @@ ${cards}
 </svg>`;
 }
 
+/* ---------------------------------------------------------------- footer */
+function footer() {
+  const W = 1000, H = 150;
+  const wave = (base, amp, dur, op, fill) => {
+    const p = (a) => `M0,${base} C150,${base + a} 350,${base - a} 500,${base} C650,${base + a} 850,${base - a} 1000,${base} L1000,${H} L0,${H} Z`;
+    return `<path fill="${fill}" fill-opacity="${op}"><animate attributeName="d" dur="${dur}s" repeatCount="indefinite" values="${p(amp)};${p(-amp)};${p(amp)}"/></path>`;
+  };
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Abhinand P P - thanks for visiting">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2027"/><stop offset="0.5" stop-color="#203A43"/><stop offset="1" stop-color="#2C5364"/></linearGradient>
+  <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="350" y1="0" x2="650" y2="0" spreadMethod="repeat">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#7fe0ff"/><stop offset="1" stop-color="#ffffff"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="-300 0" to="300 0" dur="4s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="round"><rect width="${W}" height="${H}" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+  <rect width="${W}" height="${H}" fill="url(#bg)"/>
+  ${wave(95, 16, 6, 0.5, "#2C5364")}
+  ${wave(110, 13, 4.5, 0.7, "#203A43")}
+  ${wave(125, 10, 3.5, 0.95, "#0F2027")}
+  <text x="500" y="62" text-anchor="middle" font-family="${FONT}" font-size="40" font-weight="800" fill="url(#shine)" filter="url(#glow)" letter-spacing="1">Abhinand P P
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="4s" repeatCount="indefinite"/></text>
+  <text x="500" y="88" text-anchor="middle" font-family="${MONO}" font-size="14" fill="#9fd8e8">Thanks for stopping by. Let's build something solid.</text>
+</g>
+</svg>`;
+}
+
+writeFileSync("assets/footer.svg", footer());
 writeFileSync("assets/header.svg", header());
 writeFileSync("assets/tagline.svg", tagline());
 writeFileSync("assets/skills.svg", skills());
