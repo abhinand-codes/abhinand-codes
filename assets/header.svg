@@ -1,23 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
-  <defs>
-    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0F2027"/>
-      <stop offset="0.5" stop-color="#203A43"/>
-      <stop offset="1" stop-color="#2C5364"/>
-    </linearGradient>
-    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2C5364" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#0F2027" stop-opacity="0.9"/>
-    </linearGradient>
-  </defs>
-  <rect width="1000" height="200" fill="url(#hbg)"/>
-  <path fill="url(#wave)">
-    <animate attributeName="d" dur="6s" repeatCount="indefinite"
-      values="M0,160 C150,190 350,130 500,160 C650,190 850,130 1000,160 L1000,200 L0,200 Z;M0,160 C150,130 350,190 500,160 C650,130 850,190 1000,160 L1000,200 L0,200 Z;M0,160 C150,190 350,130 500,160 C650,190 850,130 1000,160 L1000,200 L0,200 Z"/>
-  </path>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Abhinand P P - Laravel Backend Engineer, Enterprise SaaS and Compliance Systems">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0F2027"/><stop offset="0.5" stop-color="#203A43"/><stop offset="1" stop-color="#2C5364"/>
+  </linearGradient>
+  <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="700" y2="0" spreadMethod="repeat">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#7fe0ff"/><stop offset="1" stop-color="#ffffff"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="-400 0" to="400 0" dur="5s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="round"><rect width="1000" height="280" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+  <rect width="1000" height="280" fill="url(#bg)"/>
+  <circle cx="860" cy="60" r="150" fill="#7fe0ff" opacity="0.07"><animate attributeName="r" values="140;170;140" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="120" cy="220" r="120" fill="#9fd8e8" opacity="0.06"><animate attributeName="r" values="110;140;110" dur="9s" repeatCount="indefinite"/></circle>
+  <text x="40" y="250" font-family="Fira Code, Consolas, Menlo, monospace" font-size="14" fill="#9fd8e8" opacity="0">&lt;/&gt;
+      <animate attributeName="y" values="250;60" dur="7s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="7s" begin="0s" repeatCount="indefinite"/>
+    </text>
+<text x="123" y="230" font-family="Fira Code, Consolas, Menlo, monospace" font-size="17" fill="#9fd8e8" opacity="0">{ }
+      <animate attributeName="y" values="230;40" dur="8.6s" begin="-0.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="8.6s" begin="-0.9s" repeatCount="indefinite"/>
+    </text>
+<text x="206" y="210" font-family="Fira Code, Consolas, Menlo, monospace" font-size="20" fill="#9fd8e8" opacity="0">$
+      <animate attributeName="y" values="210;20" dur="10.2s" begin="-1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="10.2s" begin="-1.8s" repeatCount="indefinite"/>
+    </text>
+<text x="289" y="250" font-family="Fira Code, Consolas, Menlo, monospace" font-size="14" fill="#9fd8e8" opacity="0">::
+      <animate attributeName="y" values="250;60" dur="11.8s" begin="-2.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="11.8s" begin="-2.7s" repeatCount="indefinite"/>
+    </text>
+<text x="372" y="230" font-family="Fira Code, Consolas, Menlo, monospace" font-size="17" fill="#9fd8e8" opacity="0">=&gt;
+      <animate attributeName="y" values="230;40" dur="13.4s" begin="-3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="13.4s" begin="-3.6s" repeatCount="indefinite"/>
+    </text>
+<text x="455" y="210" font-family="Fira Code, Consolas, Menlo, monospace" font-size="20" fill="#9fd8e8" opacity="0">PHP
+      <animate attributeName="y" values="210;20" dur="7s" begin="-4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="7s" begin="-4.5s" repeatCount="indefinite"/>
+    </text>
+<text x="538" y="250" font-family="Fira Code, Consolas, Menlo, monospace" font-size="14" fill="#9fd8e8" opacity="0">SQL
+      <animate attributeName="y" values="250;60" dur="8.6s" begin="-5.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="8.6s" begin="-5.4s" repeatCount="indefinite"/>
+    </text>
+<text x="621" y="230" font-family="Fira Code, Consolas, Menlo, monospace" font-size="17" fill="#9fd8e8" opacity="0">API
+      <animate attributeName="y" values="230;40" dur="10.2s" begin="-6.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="10.2s" begin="-6.3s" repeatCount="indefinite"/>
+    </text>
+<text x="704" y="210" font-family="Fira Code, Consolas, Menlo, monospace" font-size="20" fill="#9fd8e8" opacity="0">[ ]
+      <animate attributeName="y" values="210;20" dur="11.8s" begin="-7.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="11.8s" begin="-7.2s" repeatCount="indefinite"/>
+    </text>
+<text x="787" y="250" font-family="Fira Code, Consolas, Menlo, monospace" font-size="14" fill="#9fd8e8" opacity="0">&amp;&amp;
+      <animate attributeName="y" values="250;60" dur="13.4s" begin="-8.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="13.4s" begin="-8.1s" repeatCount="indefinite"/>
+    </text>
+<text x="870" y="230" font-family="Fira Code, Consolas, Menlo, monospace" font-size="17" fill="#9fd8e8" opacity="0">&lt;?php
+      <animate attributeName="y" values="230;40" dur="7s" begin="-9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="7s" begin="-9s" repeatCount="indefinite"/>
+    </text>
+<text x="953" y="210" font-family="Fira Code, Consolas, Menlo, monospace" font-size="20" fill="#9fd8e8" opacity="0">git
+      <animate attributeName="y" values="210;20" dur="8.6s" begin="-9.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.2;0.8;1" dur="8.6s" begin="-9.9s" repeatCount="indefinite"/>
+    </text>
+  <path fill="#2C5364" fill-opacity="0.55"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0,215 C150,237 350,193 500,215 C650,237 850,193 1000,215 L1000,280 L0,280 Z;M0,215 C150,193 350,237 500,215 C650,193 850,237 1000,215 L1000,280 L0,280 Z;M0,215 C150,237 350,193 500,215 C650,237 850,193 1000,215 L1000,280 L0,280 Z"/></path>
+  <path fill="#203A43" fill-opacity="0.65"><animate attributeName="d" dur="5s" repeatCount="indefinite" values="M0,232 C150,250 350,214 500,232 C650,250 850,214 1000,232 L1000,280 L0,280 Z;M0,232 C150,214 350,250 500,232 C650,214 850,250 1000,232 L1000,280 L0,280 Z;M0,232 C150,250 350,214 500,232 C650,250 850,214 1000,232 L1000,280 L0,280 Z"/></path>
+  <path fill="#0F2027" fill-opacity="0.9"><animate attributeName="d" dur="4s" repeatCount="indefinite" values="M0,248 C150,262 350,234 500,248 C650,262 850,234 1000,248 L1000,280 L0,280 Z;M0,248 C150,234 350,262 500,248 C650,234 850,262 1000,248 L1000,280 L0,280 Z;M0,248 C150,262 350,234 500,248 C650,262 850,234 1000,248 L1000,280 L0,280 Z"/></path>
   <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" dur="1.2s" begin="0.1s" fill="freeze"/>
-    <text x="50%" y="88" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Abhinand P P</text>
-    <text x="50%" y="124" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#9fd8e8">Laravel Backend Engineer — Enterprise SaaS &amp; Compliance Systems</text>
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.1s" fill="freeze"/>
+    <text x="500" y="108" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#shine)" filter="url(#glow)" letter-spacing="1">Abhinand P P</text>
+    <text x="500" y="146" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#bfeaf7">Laravel Backend Engineer</text>
+    <text x="500" y="172" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#8fc7d8" letter-spacing="2">ENTERPRISE SAAS  ·  AUDIT, RISK &amp; COMPLIANCE SYSTEMS</text>
   </g>
+  <g transform="translate(500,206)">
+    <rect x="-118" y="-15" width="236" height="30" rx="15" fill="#0b1a20" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.6"/>
+    <circle cx="-92" cy="0" r="5" fill="#34d399"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="-92" cy="0" r="5" fill="none" stroke="#34d399"><animate attributeName="r" values="5;14" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.6s" repeatCount="indefinite"/></circle>
+    <text x="8" y="5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#d1fae5">Open to remote &amp; UAE roles</text>
+  </g>
+</g>
 </svg>

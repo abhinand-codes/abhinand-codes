@@ -1,0 +1,42 @@
+{
+  "_note": "Edit levels (0-100) to change the skill bars, then run: node scripts/build-assets.mjs",
+  "overall": "Backend-first full-stack engineer",
+  "categories": [
+    {
+      "title": "Backend",
+      "icon": "{ }",
+      "skills": [
+        { "name": "PHP", "level": 90, "color": "#8892BF" },
+        { "name": "Laravel", "level": 92, "color": "#FF2D20" },
+        { "name": "REST API design", "level": 88, "color": "#2CA5E0" },
+        { "name": "MySQL", "level": 80, "color": "#4479A1" },
+        { "name": "PostgreSQL", "level": 65, "color": "#6C8EBF" },
+        { "name": "Redis", "level": 60, "color": "#DC382D" }
+      ]
+    },
+    {
+      "title": "Frontend",
+      "icon": "</>",
+      "skills": [
+        { "name": "JavaScript", "level": 78, "color": "#F7DF1E" },
+        { "name": "Vue.js", "level": 76, "color": "#42B883" },
+        { "name": "TypeScript", "level": 70, "color": "#3178C6" },
+        { "name": "Tailwind CSS", "level": 70, "color": "#38BDF8" },
+        { "name": "React", "level": 62, "color": "#61DAFB" },
+        { "name": "Next.js", "level": 55, "color": "#E5E7EB" }
+      ]
+    },
+    {
+      "title": "Engineering",
+      "icon": ">_",
+      "skills": [
+        { "name": "System design", "level": 78, "color": "#A78BFA" },
+        { "name": "Git & GitHub", "level": 85, "color": "#F05032" },
+        { "name": "Testing (Pest / PHPUnit)", "level": 70, "color": "#4FC08D" },
+        { "name": "Docker", "level": 62, "color": "#2496ED" },
+        { "name": "Stripe & payments", "level": 62, "color": "#635BFF" },
+        { "name": "CI/CD", "level": 50, "color": "#F59E0B" }
+      ]
+    }
+  ]
+}
