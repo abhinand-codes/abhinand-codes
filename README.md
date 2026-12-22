@@ -128,6 +128,8 @@ Laravel 12 + Vue 3 content platform with separate admin and reader APIs and per-
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhinand-codes/abhinand-codes/output/github-snake.svg">
   <img alt="Contribution graph with a snake eating the commits" src="https://raw.githubusercontent.com/abhinand-codes/abhinand-codes/output/github-snake-dark.svg" width="100%">
 </picture>
+<br>
+<sub><i>Every green square is a commit. The snake eats them all, so the more I ship, the longer the game.</i></sub>
 </div>
 
 <br>
