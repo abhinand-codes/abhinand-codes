@@ -69,9 +69,8 @@
     <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.1s" fill="freeze"/>
     <text x="500" y="108" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#shine)" filter="url(#glow)" letter-spacing="1">Abhinand P P</text>
     <text x="500" y="146" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#bfeaf7">Software Engineer</text>
-    <text x="500" y="172" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#8fc7d8" letter-spacing="2">PHP  ·  LARAVEL  ·  VUE  ·  TYPESCRIPT</text>
   </g>
-  <g transform="translate(500,206)">
+  <g transform="translate(500,192)">
     <rect x="-118" y="-15" width="236" height="30" rx="15" fill="#0b1a20" fill-opacity="0.75" stroke="#34d399" stroke-opacity="0.6"/>
     <circle cx="-92" cy="0" r="5" fill="#34d399"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
     <circle cx="-92" cy="0" r="5" fill="none" stroke="#34d399"><animate attributeName="r" values="5;14" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.6s" repeatCount="indefinite"/></circle>
