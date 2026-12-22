@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Abhinand P P — Software Engineer"/>
+<img src="assets/header.svg" width="100%" alt="Abhinand P P — Laravel backend engineer building audit, risk and compliance SaaS"/>
 
 <a href="https://abhinand-portfolio-six.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/abhinand-pp/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -32,7 +32,7 @@ small and correct than something large and fragile.
 ## 🧠 Languages & Skills
 
 <div align="center">
-<img src="assets/skills.svg" width="100%" alt="Skill ratings across backend, frontend, frameworks, engineering and deployment. PHP 90, Laravel 92, Blade 85, HTML and CSS 85, JavaScript 78, Vue 76, Node.js 62. Overall 70 out of 100. Currently learning Rust.""/>
+<img src="assets/skills.svg" width="100%" alt="Skill ratings across backend, frontend, frameworks, engineering and deployment. PHP 90, Laravel 92, Blade 85, HTML and CSS 85, JavaScript 78, Vue 76, Node.js 62. Currently learning Rust."/>
 </div>
 
 <br>

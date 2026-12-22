@@ -101,7 +101,6 @@ function skills() {
   const cfg = JSON.parse(readFileSync("scripts/skills.json", "utf8"));
   const all = cfg.categories.flatMap((c) => c.skills);
   const rated = cfg.categories.filter((c) => !c.learning).flatMap((c) => c.skills);
-  const overall = Math.round(rated.reduce((a, s) => a + s.level, 0) / rated.length);
   const W = 1000, CARD_W = 304, GAP = 20, X0 = 24, ROW = 46, HEAD = 58;
   const COLS = 3, TOP = 78, ROW_GAP = 20;
   const bandRows = [];
@@ -136,20 +135,11 @@ function skills() {
     </g>`;
   }).join("\n");
 
-  const offset = (CIRC * (1 - overall / 100)).toFixed(1);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`Skill ratings. Overall ${overall} out of 100. ${all.map((s) => `${s.name} ${s.level}%`).join(", ")}`)}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`Skill ratings. ${all.map((s) => `${s.name} ${s.level}%`).join(", ")}`)}">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2027"/><stop offset="0.5" stop-color="#203A43"/><stop offset="1" stop-color="#2C5364"/></linearGradient></defs>
 <rect width="${W}" height="${H}" rx="18" fill="url(#bg)"/>
 <text x="${X0}" y="40" font-family="${FONT}" font-size="22" font-weight="800" fill="#ffffff">Languages &amp; Skills</text>
 <text x="${X0}" y="62" font-family="${FONT}" font-size="13" fill="#8fc7d8">${esc(cfg.overall)} · self-rated, updated with the work</text>
-<g transform="translate(${W - X0 - R - 120},38)">
-  <circle r="${R}" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="6"/>
-  <circle r="${R}" fill="none" stroke="#34d399" stroke-width="6" stroke-linecap="round" transform="rotate(-90)" stroke-dasharray="${CIRC.toFixed(1)}" stroke-dashoffset="${CIRC.toFixed(1)}">
-    <animate attributeName="stroke-dashoffset" from="${CIRC.toFixed(1)}" to="${offset}" dur="1.6s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></circle>
-  <text y="6" text-anchor="middle" font-family="${FONT}" font-size="16" font-weight="800" fill="#ffffff">${overall}</text>
-  <text x="${R + 14}" y="-2" font-family="${FONT}" font-size="12" fill="#8fc7d8">OVERALL</text>
-  <text x="${R + 14}" y="16" font-family="${FONT}" font-size="14" font-weight="700" fill="#d1fae5">${overall} / 100</text>
-</g>
 ${cards}
 </svg>`;
 }
