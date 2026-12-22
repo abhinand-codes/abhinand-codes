@@ -14,7 +14,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#a371f7&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+            dist/github-snake.svg?color_snake=#22d3ee&color_dots=#161b2c,#fde047,#fb923c,#f472b6,#c084fc
       - name: Style the snake card
         run: node scripts/style-snake.mjs dist/github-snake.svg
       - uses: crazy-max/ghaction-github-pages@v4
