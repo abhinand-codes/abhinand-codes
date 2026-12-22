@@ -22,7 +22,7 @@ small and correct than something large and fragile.
 
 | | |
 |---|---|
-| 🔭 **Working on** | Enterprise GRC / compliance backends at work |
+| 🔭 **Working on** | Laravel APIs for enterprise audit, risk & compliance (GRC) platforms, where data integrity and permissions can't be wrong |
 | 🌱 **Sharpening** | CI/CD, system design, and AI-agent tooling ([Agent Ledger](https://github.com/abhinand-codes/agent-ledger)) |
 | 📍 **Based in** | Kannur, India — open to remote and UAE roles |
 | 📫 **Reach me** | [abhinand.codes@gmail.com](mailto:abhinand.codes@gmail.com) |
