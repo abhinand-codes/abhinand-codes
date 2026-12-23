@@ -144,33 +144,6 @@ ${cards}
 </svg>`;
 }
 
-/* ---------------------------------------------------------------- footer */
-function footer() {
-  const W = 1000, H = 150;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Let's build something solid. Contact abhinand.codes@gmail.com">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2027"/><stop offset="0.5" stop-color="#203A43"/><stop offset="1" stop-color="#2C5364"/></linearGradient>
-  <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="700" y2="0" spreadMethod="repeat">
-    <stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#7fe0ff"/><stop offset="1" stop-color="#ffffff"/>
-    <animateTransform attributeName="gradientTransform" type="translate" from="-400 0" to="400 0" dur="5s" repeatCount="indefinite"/>
-  </linearGradient>
-  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fe0ff" stop-opacity="0"/><stop offset="0.5" stop-color="#7fe0ff"/><stop offset="1" stop-color="#7fe0ff" stop-opacity="0"/></linearGradient>
-  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <clipPath id="round"><rect width="${W}" height="${H}" rx="18"/></clipPath>
-</defs>
-<g clip-path="url(#round)">
-  <rect width="${W}" height="${H}" fill="url(#bg)"/>
-  <circle cx="880" cy="40" r="110" fill="#7fe0ff" opacity="0.07"><animate attributeName="r" values="100;130;100" dur="8s" repeatCount="indefinite"/></circle>
-  <circle cx="110" cy="130" r="100" fill="#9fd8e8" opacity="0.06"><animate attributeName="r" values="90;115;90" dur="9s" repeatCount="indefinite"/></circle>
-  ${makeParticles(H, 140, 130)}
-  <text x="500" y="70" text-anchor="middle" font-family="${FONT}" font-size="34" font-weight="800" fill="url(#shine)" filter="url(#glow)" letter-spacing="0.5">Let's build something solid.</text>
-  <rect x="380" y="86" width="240" height="2" rx="1" fill="url(#sweep)" opacity="0.8"><animate attributeName="x" values="140;620;140" dur="6s" repeatCount="indefinite"/></rect>
-  <text x="500" y="116" text-anchor="middle" font-family="${MONO}" font-size="14" fill="#9fd8e8">abhinand.codes@gmail.com  ·  Kannur, India  ·  Open to remote &amp; UAE roles</text>
-</g>
-</svg>`;
-}
-
-writeFileSync("assets/footer.svg", footer());
 writeFileSync("assets/header.svg", header());
 writeFileSync("assets/tagline.svg", tagline());
 writeFileSync("assets/skills.svg", skills());
