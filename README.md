@@ -123,8 +123,8 @@ Laravel 12 + Vue 3 content platform with separate admin and reader APIs and per-
 <br>
 
 <div align="center">
-<img alt="Self-playing arcade Snake: a snake chases randomly placed apples, grows, and the score climbs" src="https://raw.githubusercontent.com/abhinand-codes/abhinand-codes/output/github-snake.svg?v=game1" width="100%">
+<img alt="Self-playing arcade Snake: a snake eats a board of coloured apples, then a new level drops them at random positions" src="https://raw.githubusercontent.com/abhinand-codes/abhinand-codes/output/github-snake.svg?v=game2" width="100%">
 <br>
-<sub><i>A fresh game every few hours: random apples, random routes. Score = apples eaten.</i></sub>
+<sub><i>Colored apples land at random spots. The snake clears the board, then the next level drops a new set. A fresh game every few hours.</i></sub>
 </div>
 
