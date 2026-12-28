@@ -10,7 +10,7 @@ import { randomInt } from "node:crypto";
 const OUT = process.argv[2] ?? "dist/github-snake.svg";
 
 const COLS = 53, ROWS = 7, PITCH = 16;
-const TICK = 70; // ms per cell the snake moves
+const TICK = 87.5; // ms per cell the snake moves (20% slower than the original 70ms)
 const LEVELS = 3; // rounds of apples per loop
 const PER_LEVEL = 10; // apples on the board at the start of each level
 const START_LEN = 4;
@@ -222,21 +222,33 @@ for (let j = MAX_LEN - 1; j >= 0; j--) {
       `@keyframes g${j}{0%,${pct(grown)}%{opacity:0}${pct(grown + 0.01)}%,100%{opacity:1}}` +
       `.s${j}{opacity:0;animation:mv ${DUR}ms linear infinite both,g${j} ${DUR}ms linear infinite;animation-delay:${j * TICK}ms,0ms}`;
   }
-  segSvg += `<rect class="s s${j}" x="${off.toFixed(2)}" y="${off.toFixed(2)}" width="${w.toFixed(2)}" height="${w.toFixed(2)}" rx="${(w / 2.4).toFixed(2)}" fill="${j === 0 ? "#22d3ee" : bodyColor(j)}"/>`;
+  segSvg += `<rect class="s s${j}${j === 0 ? " hf" : ""}" x="${off.toFixed(2)}" y="${off.toFixed(2)}" width="${w.toFixed(2)}" height="${w.toFixed(2)}" rx="${(w / 2.4).toFixed(2)}" fill="${j === 0 ? "#22d3ee" : bodyColor(j)}"/>`;
 }
 
 // Apples: all of a level's apples appear together and vanish as they are eaten.
 let appleCss = "";
 let appleSvg = "";
+let fxSvg = "";
+let delayCss = ""; // must come after the shared animation shorthands
 apples.forEach((a, i) => {
   appleCss +=
-    `@keyframes a${i}{0%,${pct(a.spawn)}%{opacity:0}${pct(a.spawn + 0.8)}%,${pct(a.eaten)}%{opacity:1}${pct(a.eaten + 0.8)}%,100%{opacity:0}}` +
+    `@keyframes a${i}{0%,${pct(a.spawn)}%{opacity:0}${pct(a.spawn + 0.8)}%,${pct(a.eaten)}%{opacity:1}${pct(a.eaten + 2)}%,100%{opacity:0}}` +
     `.a${i}{opacity:0;animation:a${i} ${DUR}ms linear infinite}`;
+  delayCss += `.e${i}>*,.k${i}{animation-delay:${Math.round(a.eaten * TICK)}ms}`;
   appleSvg +=
-    `<g class="ap a${i}" transform="translate(${px(a.c)},${px(a.r)})">` +
+    `<g class="ap a${i}" transform="translate(${px(a.c)},${px(a.r)})"><g class="pop k${i}">` +
     `<circle class="pl" cx="8" cy="8.6" r="6.2" fill="${a.color}"/>` +
     `<circle cx="6" cy="6.8" r="1.5" fill="#fff" opacity="0.55"/>` +
-    `<path d="M8 2.9 q2.6 -2.8 4.8 -0.9 q-2.4 2.6 -4.8 0.9z" fill="#4ade80"/></g>`;
+    `<path d="M8 2.9 q2.6 -2.8 4.8 -0.9 q-2.4 2.6 -4.8 0.9z" fill="#4ade80"/></g></g>`;
+  // Eat effect: shockwave ring, a burst of sparks and a "+1" that floats up.
+  // It sits above the snake and plays once the head reaches the apple.
+  fxSvg +=
+    `<g class="e${i}" transform="translate(${px(a.c)},${px(a.r)})" pointer-events="none">` +
+    `<circle class="rg" cx="8" cy="8" r="5" fill="none" stroke="${a.color}"/>` +
+    [0, 1, 2, 3, 4, 5, 6, 7]
+      .map((k) => `<circle class="pt q${k}" cx="8" cy="8" r="${k % 2 ? 1.5 : 2}" fill="${k % 3 === 2 ? "#fff" : a.color}"/>`)
+      .join("") +
+    `<text class="pp" x="8" y="3" text-anchor="middle" font-size="10" fill="${a.color}" stroke="#070b16" stroke-width="3" paint-order="stroke">+1</text></g>`;
 });
 
 // HUD: score and level counters, one <text> per value, shown between two times.
@@ -257,7 +269,11 @@ const counter = (name, times, x, fill, fmt) => {
     else if (i === 0) f = `0%,${pct(b)}%{opacity:1}${pct(b + 0.01)}%,100%{opacity:0}`;
     else if (i === times.length) f = `0%,${pct(a)}%{opacity:0}${pct(a + 0.01)}%,100%{opacity:1}`;
     else f = `0%,${pct(a)}%{opacity:0}${pct(a + 0.01)}%,${pct(b)}%{opacity:1}${pct(b + 0.01)}%,100%{opacity:0}`;
-    css += `@keyframes ${name}${i}{${f}}.${name}${i}{opacity:0;animation:${name}${i} ${DUR}ms linear infinite}`;
+    // every value but the first pops in with a quick bump
+    const anim = i === 0
+      ? `animation:${name}${i} ${DUR}ms linear infinite`
+      : `animation:${name}${i} ${DUR}ms linear infinite,bump ${DUR}ms linear infinite;animation-delay:0ms,${Math.round(a * TICK)}ms`;
+    css += `@keyframes ${name}${i}{${f}}.${name}${i}{opacity:0;transform-box:fill-box;transform-origin:center;${anim}}`;
     svgText += `<text class="${name}${i}" x="${x}" y="${ty}" fill="${fill}" font-size="15" letter-spacing="2">${fmt(i)}</text>`;
   }
   return { css, svg: svgText };
@@ -272,6 +288,48 @@ let cells = "";
 for (let c = 0; c < COLS; c++)
   for (let r = 0; r < ROWS; r++) cells += `<rect class="c" x="${2 + c * PITCH}" y="${2 + r * PITCH}"/>`;
 
+// Head flash: the head glows white for a moment each time it eats.
+const eats = apples.map((a) => a.eaten).sort((a, b) => a - b);
+let hf = "0%{fill:#22d3ee}";
+eats.forEach((t, i) => {
+  const next = eats[i + 1] ?? Infinity;
+  hf += `${pct(t)}%{fill:#22d3ee}${pct(t + 0.3)}%{fill:#ecfeff}`;
+  if (next - t > 1.6) hf += `${pct(t + 1.5)}%{fill:#22d3ee}`;
+});
+hf += "100%{fill:#22d3ee}";
+
+// Shared keyframes for the eat effects (each apple only sets its animation-delay).
+const w = (ms) => ((ms / DUR) * 100).toFixed(4);
+const EASE = "cubic-bezier(.12,.8,.3,1)";
+const sparks = [0, 1, 2, 3, 4, 5, 6, 7]
+  .map((k) => {
+    const ang = (k * 45 + 22.5) * (Math.PI / 180), dist = k % 2 ? 22 : 14;
+    const dx = (Math.cos(ang) * dist).toFixed(1), dy = (Math.sin(ang) * dist).toFixed(1);
+    return `@keyframes q${k}{0%{transform:translate(0,0) scale(1);opacity:1;animation-timing-function:${EASE}}${w(560)}%{transform:translate(${dx}px,${dy}px) scale(.15);opacity:0}100%{opacity:0}}.q${k}{animation-name:q${k}}`;
+  })
+  .join("");
+const fx =
+  `.pop{transform-box:fill-box;transform-origin:center;animation:popk ${DUR}ms linear infinite}` +
+  `@keyframes popk{0%{transform:scale(1);animation-timing-function:ease-out}${w(60)}%{transform:scale(1.5);animation-timing-function:ease-in}${w(170)}%{transform:scale(0)}${w(171)}%,100%{transform:scale(1)}}` +
+  `.rg{opacity:0;transform-box:fill-box;transform-origin:center;stroke-width:2;animation:rgk ${DUR}ms linear infinite}` +
+  `@keyframes rgk{0%{transform:scale(.4);opacity:.95;stroke-width:2.4;animation-timing-function:${EASE}}${w(620)}%{transform:scale(3.2);opacity:0;stroke-width:.3}100%{opacity:0}}` +
+  `.pt{opacity:0;transform-box:fill-box;transform-origin:center;animation-duration:${DUR}ms;animation-iteration-count:infinite;animation-timing-function:linear}` +
+  sparks +
+  `.pp{opacity:0;transform-box:fill-box;transform-origin:center;font-weight:700;animation:ppk ${DUR}ms linear infinite}` +
+  `@keyframes ppk{0%{transform:translateY(6px) scale(.5);opacity:0;animation-timing-function:ease-out}${w(110)}%{transform:translateY(-1px) scale(1.35);opacity:1;animation-timing-function:ease-out}${w(240)}%{transform:translateY(-5px) scale(1);opacity:1;animation-timing-function:ease-in}${w(900)}%{transform:translateY(-17px) scale(.9);opacity:0}100%{opacity:0}}` +
+  `@keyframes bump{0%{transform:scale(1.9);animation-timing-function:ease-out}${w(300)}%{transform:scale(1)}100%{transform:scale(1)}}` +
+  `.hf{animation:mv ${DUR}ms linear infinite both,hf ${DUR}ms linear infinite}@keyframes hf{${hf}}` +
+  `.lc{opacity:0;transform-box:fill-box;transform-origin:center;animation:lck ${DUR}ms linear infinite}` +
+  `@keyframes lck{0%{opacity:0;transform:scale(.6);animation-timing-function:${EASE}}${w(220)}%{opacity:1;transform:scale(1)}${w(1100)}%{opacity:1;transform:scale(1.04)}${w(1400)}%{opacity:0;transform:scale(1.2)}100%{opacity:0}}`;
+
+// "LEVEL CLEAR" banner at the end of each round
+let banners = "";
+levels.forEach((l, i) => {
+  const label = i === levels.length - 1 ? "BOARD CLEARED" : "LEVEL CLEAR";
+  banners +=
+    `<text class="lc" x="${(COLS * PITCH) / 2}" y="${(ROWS * PITCH) / 2 + 6}" text-anchor="middle" font-size="18" letter-spacing="6" fill="#fde047" stroke="#070b16" stroke-width="5" paint-order="stroke" style="animation-delay:${Math.round(l.end * TICK)}ms">${label}</text>`;
+});
+
 const FONT = `font-family="'Courier New', Consolas, Menlo, monospace" font-weight="700"`;
 const card = (extra) =>
   `<rect x="${X0 + 0.75}" y="${TOP + 0.75}" width="${W - 1.5}" height="${H - 1.5}" rx="12" ${extra}/>`;
@@ -285,7 +343,9 @@ const css =
   segCss +
   appleCss +
   score.css +
-  level.css;
+  level.css +
+  fx +
+  delayCss;
 
 const svg =
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${X0} ${TOP} ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Arcade snake game: a snake eats a board of coloured apples, then a new board appears at random positions">` +
@@ -312,6 +372,8 @@ const svg =
   cells +
   appleSvg +
   segSvg +
+  fxSvg +
+  banners +
   card(`fill="url(#scan)" pointer-events="none"`) +
   `</svg>`;
 
