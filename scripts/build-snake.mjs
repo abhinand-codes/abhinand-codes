@@ -10,7 +10,7 @@ import { randomInt } from "node:crypto";
 const OUT = process.argv[2] ?? "dist/github-snake.svg";
 
 const COLS = 53, ROWS = 7, PITCH = 16;
-const TICK = 87.5; // ms per cell the snake moves (20% slower than the original 70ms)
+const TICK = 110; // ms per cell the snake moves (originally 70ms, now ~36% slower)
 const LEVELS = 3; // rounds of apples per loop
 const PER_LEVEL = 10; // apples on the board at the start of each level
 const START_LEN = 4;
